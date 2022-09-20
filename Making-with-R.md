@@ -1,12 +1,18 @@
-* Making a plot
-![image](https://user-images.githubusercontent.com/112858385/191271873-384372c2-e079-4a8f-afb5-2de5a4c20e97.png)  
-![image](https://user-images.githubusercontent.com/112858385/191272015-f8efe434-6e36-4768-a5da-0ba22c63f6f8.png)  
-* Load .csv
-![스크린샷(1)](https://user-images.githubusercontent.com/112858385/191272262-2a80ec9e-5bb4-411b-9372-24c718f151b2.png)  
+* Making a plot  
+  
+![image](https://user-images.githubusercontent.com/112858385/191273125-074147d8-a577-4428-8a42-7879195e3af7.png)  
+![image](https://user-images.githubusercontent.com/112858385/191273235-c6f024dc-c55a-4ed4-8bd5-254669f20679.png)  
+* Load .csv  
+  
+![스크린샷(1)](https://user-images.githubusercontent.com/112858385/191273368-b67e70fe-8df3-4dda-b1f7-b54238e8d875.png)  
 * Conjoined!  
-![스크린샷(2)](https://user-images.githubusercontent.com/112858385/191272409-a464f2f9-4f8d-47cc-a2e8-9d8e7dd687b3.png)  
+  
+![스크린샷(2)](https://user-images.githubusercontent.com/112858385/191273653-c1648180-f3ce-41af-90d1-f0620e1f91c4.png)  
 * Fin  
-![스크린샷(5)](https://user-images.githubusercontent.com/112858385/191272551-9a2717eb-aad2-4a9e-a203-94c77f2a9170.png)
+  
+![스크린샷(5)](https://user-images.githubusercontent.com/112858385/191273766-9dabdd96-8aed-4c13-8f10-6ba2a07146db.png)
+
+
 
 
 
